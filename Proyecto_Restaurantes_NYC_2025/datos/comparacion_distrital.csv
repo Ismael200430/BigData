@@ -1,0 +1,6 @@
+distrito,total_inspecciones,total_quejas,total_infracciones,total_infracciones_criticas,quejas_intoxicacion,quejas_establecimiento,tasa_infracciones,quejas_por_100_inspecciones,porcentaje_infracciones_criticas
+BRONX,2562,1116,8100,4361,198,918,3.1616,43.5597,53.8395
+BROOKLYN,6557,3418,20026,10538,600,2818,3.0541,52.1275,52.6216
+MANHATTAN,9951,4479,30075,15679,1004,3475,3.0223,45.0106,52.133
+QUEENS,6814,2550,22810,12214,476,2074,3.3475,37.423,53.5467
+STATEN ISLAND,790,414,2383,1371,63,351,3.0165,52.4051,57.5325

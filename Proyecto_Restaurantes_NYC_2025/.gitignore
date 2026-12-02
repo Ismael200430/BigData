@@ -1,0 +1,31 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+entorno/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Datos originales descargados localmente
+Notebooks/datos/originales/
+*.jsonl
+
+# Archivos temporales del sistema
+Thumbs.db
+.DS_Store
+~$*
+# Incluir los datos analíticos exportados de Databricks
+!/datos/
+/datos/*
+!/datos/*.csv
